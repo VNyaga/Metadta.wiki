@@ -3,3 +3,4 @@
 3. Hypothesis tested in RR
 4. State version of stata
 5. move to melogit
+6. Add BIC & AIC 
